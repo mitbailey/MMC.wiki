@@ -1,3 +1,5 @@
+## Links
+1. [PyQt use built-in icons](https://www.pythonguis.com/faq/built-in-qicons-pyqt/)
 ## Example for value class with update callback
 ```python
 class SObject:
