@@ -1,5 +1,6 @@
 ## Links
 1. [PyQt use built-in icons](https://www.pythonguis.com/faq/built-in-qicons-pyqt/)
+1. [Plot mouse hover callback](https://stackoverflow.com/questions/39079562/matplotlib-animation-vertical-cursor-line-through-subplots)
 ## Example for value class with update callback
 ```python
 class SObject:
